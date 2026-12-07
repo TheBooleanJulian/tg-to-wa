@@ -142,6 +142,8 @@ This project is dual licensed.
 - **Commercial License** — for organisations that want to embed, modify, or distribute this software without AGPLv3's obligations. See [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
 <!-- tbj:license:end -->
 
+`whatsapp-web.js` is an unofficial library and is not affiliated with WhatsApp or Meta. Use a dedicated phone number to avoid risk to your primary WhatsApp account.
+
 ---
 
 <div align="center">
