@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/assets/hero.png" alt="TG to WA: Auto-forward posts from a Telegram channel to a WhatsApp group: text, photos, videos, GIFs, audio, documents, stickers and polls" width="100%"></p>
+
 <div align="center">
 
 # tg-to-wa
@@ -131,17 +133,12 @@ tg-to-wa/
 
 - **2026-05-08** — Initial release: Telegram channel → WhatsApp group forwarder supporting text, media, stickers, and polls.
 
+<!-- tbj:license:start · managed by tbj-brand — edits inside are overwritten -->
 ## License
 
 This project is dual licensed.
 
-- Community Edition — [GNU Affero General Public License v3 (AGPLv3)](LICENSE). Free to use, modify, and self-host. If you distribute a modified version or run it as a network service, you must make the corresponding source available.
-- Commercial License — for organisations that want to embed, modify, or distribute this software without AGPLv3's obligations. See [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
+- **Community Edition** — [GNU Affero General Public License v3 (AGPLv3)](LICENSE). Free to use, modify, and self-host. If you distribute a modified version or run it as a network service, you must make the corresponding source available.
+- **Commercial License** — for organisations that want to embed, modify, or distribute this software without AGPLv3's obligations. See [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
+<!-- tbj:license:end -->
 
-`whatsapp-web.js` is an unofficial library and is not affiliated with WhatsApp or Meta. Use a dedicated phone number to avoid risk to your primary WhatsApp account.
-
----
-
-<div align="center">
-<sub>Built by <a href="https://github.com/TheBooleanJulian">@TheBooleanJulian</a></sub>
-</div>
