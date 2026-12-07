@@ -27,7 +27,7 @@ tg-to-wa listens to a Telegram channel and mirrors every post into a WhatsApp gr
 
 | Layer | Choice |
 |---|---|
-| Runtime | Node.js ≥ 18 |
+| Runtime | Node.js ≥ 20 |
 | Telegram | [telegraf](https://telegraf.js.org/) |
 | WhatsApp | [whatsapp-web.js](https://wwebjs.dev/) (Puppeteer-driven) |
 | QR display | [qrcode-terminal](https://github.com/gtanner/qrcode-terminal) |
