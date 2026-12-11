@@ -3,3 +3,5 @@ node_modules/
 .wwebjs_auth/
 .wwebjs_cache/
 *.log
+# Google Drive / Windows folder metadata, never commit
+desktop.ini
