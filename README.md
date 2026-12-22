@@ -38,7 +38,9 @@ tg-to-wa listens to a Telegram channel and mirrors every post into a WhatsApp gr
 
 ## Screenshots
 
-_Screenshots coming soon._
+Demo chat with sample data, drawn from the forwarder's own message code. It is not a capture of a real conversation.
+
+![Demo WhatsApp group: a text post and a photo post forwarded from a Telegram channel](docs/screenshots/demo-chat.png)
 
 ## Quick Start
 
